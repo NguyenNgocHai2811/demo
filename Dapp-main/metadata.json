@@ -1,0 +1,5 @@
+{
+  "name": "University Soulbound Certs",
+  "description": "A decentralized application to issue and verify soulbound academic degrees on the Sepolia testnet.",
+  "requestFramePermissions": []
+}
